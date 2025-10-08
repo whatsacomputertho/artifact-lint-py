@@ -19,7 +19,7 @@ The default schema for a linter config. Lint rule class names are the keys,
 and we validate that the enabled property is a boolean
 """
 
-class LinterConfig(Generic(T)):
+class LinterConfig(Generic[T]):
     """
     The LinterConfig class represents the configuration for a linter
     """

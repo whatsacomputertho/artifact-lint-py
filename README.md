@@ -1,10 +1,12 @@
+![artifact-lint-py](https://raw.githubusercontent.com/whatsacomputertho/artifact-lint-py/main/doc/source/_static/artifact-lint-py.png)
+
 # artifact-lint-py
 
 A python framework for developing artifact linters
 
-**Docs**: TODO
+**Docs**: https://whatsacomputertho.github.io/artifact-lint-py/
 
-**Contributing**: TODO
+**Contributing**: [CONTRIBUTING.md](https://github.com/whatsacomputertho/artifact-lint-py/blob/main/CONTRIBUTING.md)
 
 ## Quick Example
 
@@ -28,11 +30,11 @@ integer_is_even = IntegerIsEven()
 
 # Lint an even integer
 even_result = integer_is_even.lint(2)
-print(even_result.summary())
+print(even_result)
 
 # Lint an odd integer
 odd_result = integer_is_even.lint(337)
-print(odd_result.summary())
+print(odd_result)
 ```
 
 To run this example, simply execute the following from the root of this repository

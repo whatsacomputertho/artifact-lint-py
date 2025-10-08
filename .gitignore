@@ -1,1 +1,4 @@
 __pycache__
+sphinx
+dist
+artifact_lint_py.egg-info

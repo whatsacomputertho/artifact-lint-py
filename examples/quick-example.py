@@ -33,8 +33,8 @@ integer_is_even = IntegerIsEven()
 
 # Lint an even integer
 even_result = integer_is_even.lint(2)
-print(even_result.summary())
+print(even_result)
 
 # Lint an odd integer
 odd_result = integer_is_even.lint(337)
-print(odd_result.summary())
+print(odd_result)

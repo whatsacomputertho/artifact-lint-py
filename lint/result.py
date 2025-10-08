@@ -24,11 +24,11 @@ class LintResult:
         self.status = status
         self.message = message
 
-    def summary(self) -> str:
+    def __str__(self) -> str:
         """
-        Returns a summary of the lint result as a string
+        Formats the lint result as a string
 
         Returns:
-            str: The lint result summary
+            str: The lint result as a string
         """
         return f"{str(self.status)}: {self.message}"
