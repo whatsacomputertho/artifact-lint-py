@@ -4,12 +4,15 @@ from typing import Generic, Any
 
 DEFAULT_LINTER_CONFIG_SCHEMA = {
     "type": "object",
+    "additionalProperties": False,
     "patternProperties": {
-        "^[A-Za-z_][A-Za-z0-9_]*$": {
+        "^[A-Z][a-zA-Z0-9]*$": {
             "type": "object",
+            "required": [ "enabled" ],
             "properties": {
-                "name": "enabled",
-                "type": "boolean"
+                "enabled": {
+                    "type": "boolean"
+                }
             }
         }
     }
@@ -49,7 +52,7 @@ class LinterConfig(Generic[T]):
             self,
             config: dict[str, Any],
             schema: dict[str, Any]=DEFAULT_LINTER_CONFIG_SCHEMA
-        ) -> "LinterConfig":
+        ):
         """
         Constructor for the LinterConfig class
 

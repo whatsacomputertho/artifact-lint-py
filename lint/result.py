@@ -10,7 +10,7 @@ class LintResult:
             self,
             status: LintStatus=LintStatus.INFO,
             message: str=""
-        ) -> "LintResult":
+        ):
         """
         Constructor for the LintResult class
 

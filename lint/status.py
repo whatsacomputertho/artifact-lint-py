@@ -10,6 +10,7 @@ class LintStatus(Enum):
     WARNING = 1
     ERROR = 2
 
+    @staticmethod
     def try_from_name(
             name: str
         ) -> tuple[Union["LintStatus", None], str]:
@@ -28,6 +29,7 @@ class LintStatus(Enum):
         except KeyError:
             return None, f"Task status name does not exist: {name}"
 
+    @staticmethod
     def try_from_value(
             value: int
         ) -> tuple[Union["LintStatus", None], str]:

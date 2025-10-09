@@ -11,7 +11,7 @@ class Linter(Generic[T]):
     def __init__(
             self,
             rules: list[LintRule[T]]
-        ) -> "Linter":
+        ):
         """
         Constructor for the Linter class
 
