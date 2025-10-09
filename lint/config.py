@@ -143,9 +143,6 @@ class LinterConfig(Generic[T]):
         Args:
             config (dict): The linter config dictionary
             schema (dict): The linter config JSON schema dictionary
-        
-        Returns:
-            LinterConfig: The initialized linter config object
         """
         # Validate the linter config
         valid, err = LinterConfig.validate_static(config, schema)

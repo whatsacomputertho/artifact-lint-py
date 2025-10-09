@@ -17,9 +17,6 @@ class LintResult:
         Args:
             status (LintStatus): The status / severity of the lint result
             message (str): A message describing the lint result
-        
-        Returns:
-            LintResult: The instantiated LintResult object
         """
         self.status = status
         self.message = message
