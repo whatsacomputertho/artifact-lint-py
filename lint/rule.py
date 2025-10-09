@@ -1,7 +1,9 @@
+from lint.config import LintRuleConfig
 from lint.result import LintResult
-from typing import Generic, TypeVar
+from lint.typing import T
+from typing import Generic
 
-T = TypeVar('T')
+DEFAULT_LINT_RULE_CONFIG = LintRuleConfig({"enabled": True})
 
 class LintRule(Generic[T]):
     """
@@ -20,13 +22,15 @@ class LintRule(Generic[T]):
 
     def lint(
             self,
-            artifact: T
+            artifact: T,
+            config: LintRuleConfig[T]=DEFAULT_LINT_RULE_CONFIG
         ) -> LintResult:
         """
         Enforces the lint rule against an artifact
 
         Args:
             artifact (T): An artifact to lint
+            config (LintRuleConfig): The configuration for this lint rule
         
         Returns:
             LintResult: The lint result

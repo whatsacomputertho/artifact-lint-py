@@ -1,6 +1,7 @@
 from lint.config import LinterConfig
 from lint.result import LintResult
-from lint.rule import LintRule, T
+from lint.rule import LintRule
+from lint.typing import T
 from typing import Generic
 
 class Linter(Generic[T]):
