@@ -9,21 +9,6 @@ class LintRule(Generic[T]):
     artifact. When enforced, it produces a LintResult which describes the
     outcome of enforcing the rule.
     """
-    def __init__(
-            self,
-            enabled: bool=True
-        ) -> "LintRule":
-        """
-        Constructor for the LintRule class
-
-        Args:
-            enabled (bool): Whether the lint rule can be enforced
-        
-        Returns:
-            LintRule: The initialized LintRule object
-        """
-        self.enabled = enabled
-
     def name(self) -> str:
         """
         Returns the name of the lint rule
