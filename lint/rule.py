@@ -23,7 +23,8 @@ class LintRule(Generic[T]):
     def lint(
             self,
             artifact: T,
-            config: LintRuleConfig[T]=DEFAULT_LINT_RULE_CONFIG
+            config: LintRuleConfig[T]=DEFAULT_LINT_RULE_CONFIG,
+            **kwargs
         ) -> LintResult:
         """
         Enforces the lint rule against an artifact

@@ -26,7 +26,8 @@ class Linter(Generic[T]):
     def lint(
             self,
             artifact: T,
-            config: LinterConfig[T]=DEFAULT_LINTER_CONFIG
+            config: LinterConfig[T]=DEFAULT_LINTER_CONFIG,
+            **kwargs
         ) -> list[LintResult]:
         """
         Applies the linter's lint rules against an artifact, returning the list
