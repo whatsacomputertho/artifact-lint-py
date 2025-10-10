@@ -47,7 +47,10 @@ class Linter(Generic[T]):
                 results.append(
                     rule.lint(
                         artifact,
-                        config.config.get(rule_name, DEFAULT_LINT_RULE_CONFIG)
+                        config.config.get(
+                            rule_name,
+                            DEFAULT_LINT_RULE_CONFIG
+                        )
                     )
                 )
             else:

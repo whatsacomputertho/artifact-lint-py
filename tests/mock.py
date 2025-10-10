@@ -1,14 +1,20 @@
 import math
+from lint.config import LintRuleConfig
 from lint.linter import Linter
 from lint.result import LintResult
-from lint.rule import LintRule
+from lint.rule import LintRule, DEFAULT_LINT_RULE_CONFIG
 from lint.status import LintStatus
 
 class IntegerIsOdd(LintRule[int]):
     """
     Test whether an integer is odd
     """
-    def lint(self, artifact: int) -> LintResult:
+    def lint(
+            self,
+            artifact: int,
+            config: LintRuleConfig[int]=DEFAULT_LINT_RULE_CONFIG,
+            **kwargs
+        ) -> LintResult:
         if artifact % 2 == 0:
             return LintResult(
                 status=LintStatus.ERROR,
@@ -23,7 +29,12 @@ class IntegerIsPrime(LintRule[int]):
     """
     Test whether an integer is prime using trial division
     """
-    def lint(self, artifact: int):
+    def lint(
+            self,
+            artifact: int,
+            config: LintRuleConfig[int]=DEFAULT_LINT_RULE_CONFIG,
+            **kwargs
+        ):
         if artifact <= 1:
             return LintResult(
                 status=LintStatus.ERROR,
