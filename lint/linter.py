@@ -50,7 +50,8 @@ class Linter(Generic[T]):
                         config.config.get(
                             rule_name,
                             DEFAULT_LINT_RULE_CONFIG
-                        )
+                        ),
+                        **kwargs
                     )
                 )
             else:
