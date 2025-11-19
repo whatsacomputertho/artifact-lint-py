@@ -20,7 +20,7 @@ print(sys.path)
 project = 'artifact-lint-py'
 copyright = '2025, Ethan Balcik'
 author = 'Ethan Balcik'
-release = '0.1.0'
+release = '1.0.1'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
